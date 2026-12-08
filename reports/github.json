@@ -1,0 +1,20 @@
+{
+  "repository_url": "https://github.com/Pedro-nll/bh-em-alerta",
+  "code_commit_sha": "a042e1672135b72665070afb23c3ab352714748b",
+  "run_id": 48173605873,
+  "run_url": "https://github.com/Pedro-nll/bh-em-alerta/actions/runs/48173605873",
+  "status": "completed",
+  "conclusion": "success",
+  "python": {
+    "passed": 31,
+    "skipped": 1,
+    "skip_reason": "Teste metamórfico da base bruta: CSV mantido fora do Git."
+  },
+  "javascript": {
+    "passed": 9,
+    "failed": 0
+  },
+  "ruff": "success",
+  "eslint": "success",
+  "published_logs": "Cópias de pytest.log e pytest.xml com caminho local e hostname removidos; originais preservados localmente."
+}

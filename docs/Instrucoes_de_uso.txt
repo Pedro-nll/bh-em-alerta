@@ -1,0 +1,17 @@
+BH em Alerta - Tópicos em Computação I
+
+Repositório do código: https://github.com/Pedro-nll/bh-em-alerta
+
+URL de acesso: https://bh-em-alerta.mossykangaroo32.chatgpt.site
+
+Como usar:
+1. Abra a URL e aguarde o carregamento. Não é necessário cadastro.
+2. Escolha regional, mês, dia da semana e faixa de horário.
+3. Clique em Consultar estimativa.
+4. Leia a média, a faixa de atenção e a explicação.
+5. Consulte o ranking, o quadro semanal e as seções Sobre o modelo e Limitações.
+6. Use Copiar link desta consulta para compartilhar o recorte.
+
+O resultado é uma estimativa agregada baseada em registros históricos da PBH. Não representa risco individual, não recomenda rotas e não substitui órgãos de trânsito ou de emergência.
+
+PDF anexo: BH_em_Alerta_Relatorio_Final.pdf

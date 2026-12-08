@@ -76,12 +76,14 @@ A explicação local troca uma dimensão por vez por uma referência fixa: Centr
 
 O comando de treino sobrescreve os artefatos locais. Execute atualizações em uma cópia/branch, confira o período e os hashes, compare versões no MESMO conjunto de avaliação e peça revisão de outro integrante antes de publicar. Ainda não há gate automatizado de degradação de 5%, configuração de versão ativa ou rollback por arquivo único. É possível restaurar uma versão pelo histórico Git; isso não satisfaz integralmente o RNF19 original.
 
-A hospedagem inicial usa Sites com arquivos estáticos. É uma adaptação ao planejamento, que previa GitHub Pages. Não há backend ou API de inferência. `web/` está pronta para GitHub Pages: crie um repositório, envie o código e habilite **Settings > Pages > GitHub Actions**, depois execute o workflow manual `pages.yml`. O workflow `ci.yml` foi preparado; sua execução no GitHub depende da criação do repositório e não deve ser relatada como já realizada.
+A hospedagem inicial usa Sites com arquivos estáticos. É uma adaptação ao planejamento, que previa GitHub Pages. Não há backend ou API de inferência. `web/` está pronta para GitHub Pages: crie um repositório, envie o código e habilite **Settings > Pages > GitHub Actions**, depois execute o workflow manual `pages.yml`. O workflow `ci.yml` foi executado e aprovado no GitHub Actions: [execução 1](https://github.com/Pedro-nll/bh-em-alerta/actions/runs/48173605873). Foram 31 testes Python aprovados, um teste da base bruta ignorado porque o CSV não integra o Git, e nove grupos JavaScript aprovados. Ruff e ESLint também passaram.
 
 Não há credenciais, segredos ou tokens no código. Os arquivos `.openai/hosting.json` e `dist/`, quando presentes, pertencem à publicação pelo Sites; não são necessários para o GitHub Pages.
 
 ## Pendências de validação humana
 
-Os resultados executados constam em `reports/`. Testes com cinco pessoas externas, leitor NVDA, Android físico, matriz completa de navegadores, Lighthouse em 4G, CI remoto e revisão por outro integrante continuam pendentes até que tenham evidência. Os 62 casos do plano anterior não são declarados automaticamente aprovados. O PDF distingue execução, cobertura parcial e pendência.
+Os resultados executados constam em `reports/`. Testes com cinco pessoas externas, leitor NVDA, Android físico, matriz completa de navegadores, Lighthouse em 4G, revisão por outro integrante continuam pendentes até que tenham evidência. Os 62 casos do plano anterior não são declarados automaticamente aprovados. O PDF distingue execução, cobertura parcial e pendência.
 
 O sistema e este material foram implementados com assistência de IA nesta sessão. A equipe deve revisar o código e o relatório, compreender o pipeline e registrar a revisão antes da submissão acadêmica.
+
+Os relatórios públicos pytest.log e pytest.xml têm caminhos locais e identificação do computador removidos; os resultados dos testes foram preservados. Caches de ferramentas não fazem parte do repositório.
