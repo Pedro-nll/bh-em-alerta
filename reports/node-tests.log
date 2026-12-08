@@ -1,0 +1,55 @@
+TAP version 13
+# Subtest: Contrato e integridade SHA-256 do artefato
+ok 1 - Contrato e integridade SHA-256 do artefato
+  ---
+  duration_ms: 12.270605
+  ...
+# Subtest: Paridade Python × JavaScript nas 4.536 combinações
+ok 2 - Paridade Python × JavaScript nas 4.536 combinações
+  ---
+  duration_ms: 34.568608
+  ...
+# Subtest: Explicação nas 4.536 consultas contra oráculo Python pré-calculado
+ok 3 - Explicação nas 4.536 consultas contra oráculo Python pré-calculado
+  ---
+  duration_ms: 157.011576
+  ...
+# Subtest: Limites de faixas, empates e valores inválidos
+ok 4 - Limites de faixas, empates e valores inválidos
+  ---
+  duration_ms: 0.805968
+  ...
+# Subtest: Entradas inválidas nunca geram previsões
+ok 5 - Entradas inválidas nunca geram previsões
+  ---
+  duration_ms: 0.253606
+  ...
+# Subtest: Parâmetros de URL válidos, incompletos, extras, duplicados e fora do domínio
+ok 6 - Parâmetros de URL válidos, incompletos, extras, duplicados e fora do domínio
+  ---
+  duration_ms: 26.285611
+  ...
+# Subtest: Ranking ordenado, sem omissões e com igualdade com consultas individuais
+ok 7 - Ranking ordenado, sem omissões e com igualdade com consultas individuais
+  ---
+  duration_ms: 65.104885
+  ...
+# Subtest: Artefatos corrompidos, incompatíveis ou truncados são rejeitados
+ok 8 - Artefatos corrompidos, incompatíveis ou truncados são rejeitados
+  ---
+  duration_ms: 100.98241
+  ...
+# Subtest: Inferência determinística e desempenho do núcleo em 50 consultas
+ok 9 - Inferência determinística e desempenho do núcleo em 50 consultas
+  ---
+  duration_ms: 3.311958
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 410.238982

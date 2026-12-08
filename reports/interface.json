@@ -1,0 +1,59 @@
+{
+  "data": "2026-12-08",
+  "ambiente": "Navegador integrado do Codex, viewport observado 1280 px",
+  "casos": [
+    {
+      "id": "UI-01",
+      "cenario": "Consulta padrão Centro-Sul, sexta, novembro,18-22",
+      "resultado": "1,3; faixa alta; explicação e aviso presentes",
+      "status": "aprovado"
+    },
+    {
+      "id": "UI-02",
+      "cenario": "Trocar regional para Pampulha e consultar",
+      "resultado": "1,2; título, ranking e quadro atualizados",
+      "status": "aprovado"
+    },
+    {
+      "id": "UI-03",
+      "cenario": "Modelo ausente via servidor de fixtures: HTTP404",
+      "resultado": "Mensagem amigável, botão Tentar de novo e inferência desabilitada",
+      "status": "aprovado"
+    },
+    {
+      "id": "UI-04",
+      "cenario": "JSON truncado",
+      "resultado": "Mensagem final em português e nenhuma previsão válida",
+      "status": "aprovado"
+    },
+    {
+      "id": "UI-05",
+      "cenario": "Versão divergente em metrics.json",
+      "resultado": "Incompatibilidade informada e inferência bloqueada",
+      "status": "aprovado"
+    },
+    {
+      "id": "UI-06",
+      "cenario": "URL com regional=xyz&mes=13",
+      "resultado": "Aviso visível e consulta padrão restaurada",
+      "status": "aprovado"
+    },
+    {
+      "id": "UI-07",
+      "cenario": "URL regional=7&mes=0&dia=6&faixa=0",
+      "resultado": "Pampulha, domingo, janeiro,00-06;0,5;faixa média",
+      "status": "aprovado"
+    },
+    {
+      "id": "UI-08",
+      "cenario": "Botão de compartilhamento",
+      "resultado": "Mensagem Link copiado. Ele contém apenas os quatro filtros.",
+      "status": "aprovado"
+    }
+  ],
+  "limites": [
+    "Resize solicitado para390px não se refletiu no viewport observado; responsividade móvel não certificada.",
+    "Não foram realizados NVDA, Lighthouse, Android físico ou sessões com usuários externos.",
+    "Recuperação após restaurar arquivo e teste offline de rede ainda não executados na interface."
+  ]
+}

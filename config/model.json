@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "bins": [[0,6],[6,10],[10,14],[14,18],[18,22],[22,24]],
+  "candidates": [
+    {"n_estimators":80,"max_depth":14,"min_samples_leaf":4},
+    {"n_estimators":80,"max_depth":14,"min_samples_leaf":16}
+  ]
+}

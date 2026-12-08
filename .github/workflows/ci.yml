@@ -1,0 +1,25 @@
+name: Verificação do BH em Alerta
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: pip install -r requirements.txt
+      - run: npm ci
+      - run: ruff check src tests
+      - run: npx eslint web tests/engine.test.js
+      - run: python -m pytest --junitxml=reports/pytest.xml
+      - run: node tests/engine.test.js
+      - uses: actions/upload-artifact@v4
+        with:
+          name: evidencias-testes
+          path: reports/

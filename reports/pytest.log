@@ -1,0 +1,22 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-8.2.0, pluggy-1.7.0
+rootdir: .
+configfile: pytest.ini
+testpaths: tests
+plugins: cov-5.0.0
+collected 32 items
+
+tests/test_pipeline.py ................................                  [100%]
+
+- generated xml file: ./reports/pytest.xml -
+
+---------- coverage: platform linux, python 3.12.16-final-0 ----------
+Name              Stmts   Miss  Cover   Missing
+-----------------------------------------------
+src/__init__.py       0      0   100%
+src/pipeline.py     205     11    95%   53, 194, 198, 201, 207, 213, 264, 316-319
+-----------------------------------------------
+TOTAL               205     11    95%
+Coverage JSON written to file reports/coverage.json
+
+============================== 32 passed in 5.27s ==============================

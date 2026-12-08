@@ -1,0 +1,1 @@
+{"name":"bh-em-alerta","version":"1.0.0","private":true,"type":"module","scripts":{"test":"node tests/engine.test.js","serve":"python3 -m http.server 8080 --directory web"},"devDependencies":{"@eslint/js":"9.39.2","eslint":"9.39.2","globals":"16.5.0"}}

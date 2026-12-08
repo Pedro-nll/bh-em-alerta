@@ -1,0 +1,46 @@
+{
+  "quality": {
+    "valido": 127283,
+    "regional_fora_das_nove": 6421,
+    "duplicatas_removidas": 0,
+    "linhas_brutas": 133704,
+    "linhas_validas_unicas": 127283,
+    "fora_do_periodo": 0,
+    "inicio": "2016-01",
+    "fim": "2026-08",
+    "linhas_modelagem": 48384,
+    "sinistros_no_periodo": 127283,
+    "arquivos": [
+      {
+        "arquivo": "20261103_sinistro_transito_vitima.csv",
+        "linhas": 133704,
+        "sha256": "961613a85d4f849fe6a2027ac8f7b363355e276b636f9e8f21a4b3b5987aa194"
+      }
+    ],
+    "periodos_completos_declarados": 128,
+    "corte_justificativa": "Janeiro/2016 a agosto/2026; limites de calendário observados no snapshot. A completude administrativa depende da PBH."
+  },
+  "metrics": {
+    "random_forest": {
+      "mae": 0.30245515102680964,
+      "rmse": 0.40188733763569423,
+      "acerto_faixas": 0.5886243386243386
+    },
+    "baseline": {
+      "mae": 0.3147010337056633,
+      "rmse": 0.4187822138611936,
+      "acerto_faixas": 0.5670194003527337
+    }
+  },
+  "selected": "random_forest",
+  "config": {
+    "n_estimators": 80,
+    "max_depth": 14,
+    "min_samples_leaf": 16
+  },
+  "thresholds": [
+    0.25,
+    0.75
+  ],
+  "gzip_bytes": 631159
+}
