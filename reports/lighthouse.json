@@ -1,0 +1,43 @@
+{
+  "data": "2026-12-08",
+  "profile": "Mobile: Moto G Power emulado, Slow 4G, Lighthouse 13.7.0; laboratório do PageSpeed Insights",
+  "runs": [
+    {
+      "url": "https://pagespeed.web.dev/analysis/https-bh-em-alerta-mossykangaroo32-chatgpt-site/7m7ebk3bw63jrat8fwofxe?form_factor=mobile",
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 92,
+      "fcp_s": 0.9,
+      "lcp_s": 0.9,
+      "tbt_ms": 40,
+      "cls": 0.003
+    },
+    {
+      "url": "https://pagespeed.web.dev/analysis/https-bh-em-alerta-mossykangaroo32-chatgpt-site/x28tpu1rd5z5ydvugidyzj?form_factor=mobile",
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 92,
+      "fcp_s": 0.9,
+      "lcp_s": 0.9,
+      "tbt_ms": 60,
+      "cls": 0.003
+    },
+    {
+      "url": "https://pagespeed.web.dev/analysis/https-bh-em-alerta-mossykangaroo32-chatgpt-site/0si8qffyg4ngbhct7zhft5?form_factor=mobile",
+      "performance": 100,
+      "accessibility": 100,
+      "best_practices": 100,
+      "seo": 92,
+      "fcp_s": 0.9,
+      "lcp_s": 0.9,
+      "tbt_ms": 40,
+      "cls": 0.003
+    }
+  ],
+  "performance_median": 100,
+  "accessibility_median": 100,
+  "scope": "Medição de laboratório, sem dados de usuários reais; não comprova conformidade WCAG completa nem substitui tempo de consulta e teste de pessoas.",
+  "other_findings": "SEO 92: aviso de robots.txt, fora dos critérios funcionais desta entrega."
+}

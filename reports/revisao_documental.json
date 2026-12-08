@@ -1,10 +1,11 @@
 {
   "data": "2026-12-08",
-  "paginas": 13,
+  "paginas": 14,
+  "paginas_guia": 3,
   "RF_presentes": 31,
   "RNF_presentes": 24,
-  "revisao_visual": "13 páginas renderizadas; revisão atualizada para GitHub e CI",
+  "revisao_visual": "Todas as 14 páginas do relatório e 3 do guia renderizadas e inspecionadas após a última geração.",
   "publicacao": "https://bh-em-alerta.mossykangaroo32.chatgpt.site",
   "repositorio": "https://github.com/Pedro-nll/bh-em-alerta",
-  "pdf_sha256": "19ff66b897a92b5a061f5cfc37340172838ff424a08b29c980dbc6e11a7ca48f"
+  "pdf_sha256": "9444e33ef333a3f413659300d9a678ab5891707a8c7ca8914177b7ffa1bcb642"
 }

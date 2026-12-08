@@ -1,0 +1,197 @@
+{
+  "data": "2026-12-08",
+  "url": "https://bh-em-alerta.mossykangaroo32.chatgpt.site/",
+  "navegador": "Chromium do navegador integrado, não equivale a teste em Android físico",
+  "consultas": [
+    {
+      "x": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "display": "0,1",
+      "faixa": "baixa"
+    },
+    {
+      "x": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "display": "1,2",
+      "faixa": "alta"
+    },
+    {
+      "x": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "display": "0,6",
+      "faixa": "média"
+    },
+    {
+      "x": [
+        3,
+        3,
+        3,
+        3
+      ],
+      "display": "0,9",
+      "faixa": "alta"
+    },
+    {
+      "x": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "display": "1,0",
+      "faixa": "alta"
+    },
+    {
+      "x": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "display": "0,2",
+      "faixa": "baixa"
+    },
+    {
+      "x": [
+        6,
+        6,
+        6,
+        0
+      ],
+      "display": "0,4",
+      "faixa": "média"
+    },
+    {
+      "x": [
+        7,
+        7,
+        0,
+        1
+      ],
+      "display": "1,4",
+      "faixa": "alta"
+    },
+    {
+      "x": [
+        8,
+        8,
+        1,
+        2
+      ],
+      "display": "0,6",
+      "faixa": "média"
+    }
+  ],
+  "consultas_conferidas_com_modelo": 9,
+  "larguras": [
+    {
+      "viewport": 360,
+      "client": 345,
+      "scroll": 345,
+      "sem_overflow_horizontal": true
+    },
+    {
+      "viewport": 390,
+      "client": 375,
+      "scroll": 375,
+      "sem_overflow_horizontal": true
+    },
+    {
+      "viewport": 768,
+      "client": 753,
+      "scroll": 753,
+      "sem_overflow_horizontal": true
+    },
+    {
+      "viewport": 1024,
+      "client": 1009,
+      "scroll": 1009,
+      "sem_overflow_horizontal": true
+    },
+    {
+      "viewport": 1366,
+      "client": 1351,
+      "scroll": 1351,
+      "sem_overflow_horizontal": true
+    },
+    {
+      "viewport": 1920,
+      "client": 1905,
+      "scroll": 1905,
+      "sem_overflow_horizontal": true
+    }
+  ],
+  "teclado": {
+    "pular_conteudo": true,
+    "consulta_com_tab_home_end_enter": true,
+    "selecao": [
+      "Venda Nova",
+      "janeiro",
+      "domingo",
+      "00h-06h"
+    ],
+    "estimativa": "0,3",
+    "foco_visivel": "outline solid"
+  },
+  "semantica": {
+    "lang": "pt-BR",
+    "h1": 1,
+    "controles_sem_rotulo": 0,
+    "resultado_aria_live": "polite"
+  },
+  "contraste_amostral": {
+    "alvos_texto": 10,
+    "menor_razao_texto": 5.718099842515582,
+    "borda_select_antes": 1.9600326536907609,
+    "borda_cor_corrigida": "#768896",
+    "nota": "Amostra de elementos; não certifica conformidade WCAG completa.",
+    "borda_select_depois": 3.6634025123282807
+  },
+  "tests_local": {
+    "python_passed": 32,
+    "javascript_groups_passed": 9,
+    "ruff": "sem erros",
+    "eslint": "sem erros"
+  },
+  "limites": [
+    "Zoom por atalho não alterou escala observada; manter teste manual a 200%.",
+    "NVDA, Android físico, navegadores externos e cinco pessoas ainda pendentes.",
+    "Consultas sem o servidor local foram verificadas; teste em modo avião de aparelho físico continua recomendado.",
+    "Aferição de 50 consultas em interface/notebook e Android ainda necessária; a medição Node não a substitui."
+  ],
+  "cookies_infraestrutura": [
+    "__cf_bm"
+  ],
+  "cookie_source": "https://developers.cloudflare.com/fundamentals/reference/policies-compliances/cloudflare-cookies/",
+  "recuperacao_404": {
+    "resultado": "aprovado",
+    "consulta_apos_retry": "1,3",
+    "botao_consulta_habilitado": true,
+    "erro_oculto": true
+  },
+  "servidor_desligado_apos_carga": {
+    "consultas": 5,
+    "resultado": "aprovado",
+    "valores": [
+      "0,8",
+      "1,3",
+      "0,8",
+      "0,9",
+      "1,0"
+    ],
+    "escopo": "Servidor HTTP local encerrado e porta inacessível; página já carregada, sem recarregar. Não equivale a ensaio em modo avião em aparelho físico."
+  },
+  "lighthouse_referencia": "reports/lighthouse.json"
+}

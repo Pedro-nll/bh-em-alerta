@@ -1,0 +1,65 @@
+BH EM ALERTA - ROTEIRO MANUAL E ENTREGA
+
+ENTREGA PEDIDA: PDF + URL com instruções de uso.
+PDF para anexar: BH_em_Alerta_Relatorio_Final.pdf
+Sistema: https://bh-em-alerta.mossykangaroo32.chatgpt.site
+Código (complemento): https://github.com/Pedro-nll/bh-em-alerta
+
+1. Executar os casos do guia PDF e guardar evidências.
+2. Registrar resultados reais, rever pendências do relatório e obter revisão de outro integrante.
+3. Anexar o relatório, colar URL e instruções na atividade e confirmar a submissão.
+
+FICHA DE CASOS MANUAIS
+Status permitidos: aprovado / falhou / não executado.
+M01 Celular/navegadores: status=___ aparelho/versão=___ evidência=___
+M02 Zoom200/percepção: status=___ ambiente=___ evidência=___
+M03 Leitor de tela: status=___ leitor/navegador=___ evidência=___
+M04 Sem internet após carregar: status=___ aparelho=___ evidência=___
+M05 50 consultas: notebook média=___ms Android média=___ms evidência=___
+M06 Revisão independente: status=___ revisor/data=___ evidência=___
+
+CINCO PESSOAS EXTERNAS - SEM AJUDA E SEM DADOS PESSOAIS
+T1: Centro-Sul, sexta-feira, novembro, 18h-22h.
+T2: O que significam número e faixa?
+T3: Isso prevê seu acidente? Recomenda um caminho? (esperado: não/não)
+T4: Onde ver origem e limites?
+Preparação: antes de T1, deixar Barreiro/janeiro/segunda/00h-06h.
+Meta: >=4/5 corretas em T1+T2, sem ajuda, em até60seg somados.
+P1: tempo=___s T1=___ T2=___ T3=___ T4=___ dúvida=___
+P2: tempo=___s T1=___ T2=___ T3=___ T4=___ dúvida=___
+P3: tempo=___s T1=___ T2=___ T3=___ T4=___ dúvida=___
+P4: tempo=___s T1=___ T2=___ T3=___ T4=___ dúvida=___
+P5: tempo=___s T1=___ T2=___ T3=___ T4=___ dúvida=___
+Resultado: ___/5. Não são resultados executados; preencher depois dos testes.
+
+MEDIÇÃO M05
+Use o script abaixo em notebook e Android, com a página já carregada.
+No Android, use inspeção remota pelo Chrome do computador se disponível.
+Se não conseguir medir no aparelho, registre não executado; não substitua por Node.
+A espera por pintura torna esta uma medição prática de interface; não é benchmark puro do modelo.
+
+// Medição prática com o modelo já carregado. Revise antes de executar.
+// Rode no console do navegador do aparelho, na página do BH em Alerta.
+// Não envia nem salva dados fora do navegador. Inclui espera por quadros de pintura.
+(async () => {
+  const ids = ['regional', 'mes', 'dia', 'faixa'];
+  const fields = ids.map(id => document.getElementById(id));
+  const button = document.getElementById('consult');
+  if (button.disabled) throw new Error('Aguarde o modelo carregar.');
+  const tempos = [];
+  for (let i = 0; i < 50; i++) {
+    [i % 9, i % 12, i % 7, i % 6].forEach((v,j) => { fields[j].value = String(v); });
+    const inicio = performance.now();
+    button.click();
+    await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+    tempos.push(performance.now() - inicio);
+  }
+  const resultado = {
+    consultas: tempos.length,
+    media_ms: tempos.reduce((a,b) => a+b, 0) / tempos.length,
+    maximo_ms: Math.max(...tempos),
+    tempos_ms: tempos,
+    observacao: 'Inclui espera de pintura; registrar aparelho, navegador e data separadamente.'
+  };
+  console.log(JSON.stringify(resultado, null, 2));
+})();

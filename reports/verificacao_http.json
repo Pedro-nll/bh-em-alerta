@@ -1,0 +1,21 @@
+{
+  "data": "2026-12-08",
+  "url": "https://bh-em-alerta.mossykangaroo32.chatgpt.site/",
+  "http": 200,
+  "https": true,
+  "sem_cookie_na_resposta": false,
+  "assets_locais": true,
+  "assets_verificados": {
+    "model.json": 200,
+    "model_card.json": 200,
+    "metrics.json": 200,
+    "limitacoes.json": 200
+  },
+  "versoes_coerentes": true,
+  "modelo_sha256": "d9240fc7cb935c6edcb2847436cb33cd96b0ad87cc81c9f053c9c2952e8f345e",
+  "hash_coincide_com_ficha": true,
+  "hash_coincide_com_copia_local": true,
+  "modelo_gzip_bytes": 631159,
+  "limite_5mb_atendido": true,
+  "limite": "Leitura HTTP e inspeção de referências; não substitui auditoria completa de privacidade ou cookies em todos os navegadores."
+}
