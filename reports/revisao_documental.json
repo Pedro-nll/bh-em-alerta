@@ -4,8 +4,10 @@
   "paginas_guia": 3,
   "RF_presentes": 31,
   "RNF_presentes": 24,
-  "revisao_visual": "Todas as 14 páginas do relatório e 3 do guia renderizadas e inspecionadas após a última geração.",
+  "revisao_visual": "14 páginas do relatório final renderizadas e inspecionadas após incluir 50 consultas funcionais e limites de validação; guia de 3 páginas preservado.",
   "publicacao": "https://bh-em-alerta.mossykangaroo32.chatgpt.site",
   "repositorio": "https://github.com/Pedro-nll/bh-em-alerta",
-  "pdf_sha256": "9444e33ef333a3f413659300d9a678ab5891707a8c7ca8914177b7ffa1bcb642"
+  "pdf_sha256": "6e5e8d9e6613004881ddb91db4480a5c6ce8f60992fd032c7f279973db6c99e0",
+  "consultas_funcionais_adicionais": 50,
+  "medicao_latencia_interface": "não realizada"
 }

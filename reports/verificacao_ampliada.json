@@ -193,5 +193,15 @@
     ],
     "escopo": "Servidor HTTP local encerrado e porta inacessível; página já carregada, sem recarregar. Não equivale a ensaio em modo avião em aparelho físico."
   },
-  "lighthouse_referencia": "reports/lighthouse.json"
+  "lighthouse_referencia": "reports/lighthouse.json",
+  "ensaio_repetido_interface": {
+    "data": "2026-12-08",
+    "ambiente": "Chromium do navegador integrado do Codex",
+    "consultas": 50,
+    "aprovadas": 50,
+    "erros_console_observados": 0,
+    "procedimento": "Alterar os quatro filtros pelos controles e clicar Consultar estimativa em cada consulta. Para i entre 0 e 49, usar regional=i%9, mês=i%12, dia=i%7, faixa=i%6.",
+    "criterios": "Título igual à regional selecionada; ranking com 9 itens; quadro com 42 células rotuladas; resultado sem NaN ou undefined.",
+    "limite": "Ensaio funcional; não mede latência em milissegundos e não substitui usuários externos ou aparelhos físicos."
+  }
 }
