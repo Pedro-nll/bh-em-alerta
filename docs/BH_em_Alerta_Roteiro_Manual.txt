@@ -2,7 +2,7 @@ BH EM ALERTA - ROTEIRO MANUAL E ENTREGA
 
 ENTREGA PEDIDA: PDF + URL com instruções de uso.
 PDF para anexar: BH_em_Alerta_Relatorio_Final.pdf
-Sistema: https://bh-em-alerta.mossykangaroo32.chatgpt.site
+Sistema: https://pedro-nll.github.io/bh-em-alerta/
 Código (complemento): https://github.com/Pedro-nll/bh-em-alerta
 
 1. Executar os casos do guia PDF e guardar evidências.

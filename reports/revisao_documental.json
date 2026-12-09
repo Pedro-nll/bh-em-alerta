@@ -4,10 +4,11 @@
   "paginas_guia": 3,
   "RF_presentes": 31,
   "RNF_presentes": 24,
-  "revisao_visual": "14 páginas do relatório final renderizadas e inspecionadas após incluir 50 consultas funcionais e limites de validação; guia de 3 páginas preservado.",
-  "publicacao": "https://bh-em-alerta.mossykangaroo32.chatgpt.site",
+  "revisao_visual": "14 páginas do relatório e 3 do guia renderizadas e inspecionadas após migração ao GitHub Pages; QR code regenerado a partir da nova URL; limites de validação preservados.",
+  "publicacao": "https://pedro-nll.github.io/bh-em-alerta/",
   "repositorio": "https://github.com/Pedro-nll/bh-em-alerta",
-  "pdf_sha256": "6e5e8d9e6613004881ddb91db4480a5c6ce8f60992fd032c7f279973db6c99e0",
+  "pdf_sha256": "7020cf95c08ea179e8e79ac4f142368016517b5a9f2b4783c5627b750066d1aa",
   "consultas_funcionais_adicionais": 50,
-  "medicao_latencia_interface": "não realizada"
+  "medicao_latencia_interface": "não realizada",
+  "qr_url": "https://pedro-nll.github.io/bh-em-alerta/"
 }

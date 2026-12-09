@@ -1,10 +1,20 @@
 {
-  "url": "https://bh-em-alerta.mossykangaroo32.chatgpt.site",
+  "url": "https://pedro-nll.github.io/bh-em-alerta/",
   "status": "succeeded",
-  "project_id": "appgprj_6b18788698008191adec05878cd95c40",
-  "version_id": "appgprj_6b18788698008191adec05878cd95c40~appgver_e61aa3db60488191871f2da5ba967fd1",
-  "commit_sha": "e2952a4e7e20c7e43dae375bc0e2f482db05185c",
-  "published_at": "2026-12-08T22:49:19.590433+00:00",
-  "hosting": "Sites - aplicação estática",
-  "access_mode": "public"
+  "hosting": "GitHub Pages - aplicação estática",
+  "access_mode": "public",
+  "commit_sha": "dd9942140b268d7b825146f40654def9d2ed571d",
+  "workflow_run_id": 48213013040,
+  "workflow_url": "https://github.com/Pedro-nll/bh-em-alerta/actions/runs/48213013040",
+  "verificacao": "reports/migracao_github_pages.json",
+  "historico_hospedagem_anterior": {
+    "url": "https://bh-em-alerta.mossykangaroo32.chatgpt.site",
+    "status": "succeeded",
+    "project_id": "appgprj_6b18788698008191adec05878cd95c40",
+    "version_id": "appgprj_6b18788698008191adec05878cd95c40~appgver_e61aa3db60488191871f2da5ba967fd1",
+    "commit_sha": "e2952a4e7e20c7e43dae375bc0e2f482db05185c",
+    "published_at": "2026-12-08T22:49:19.590433+00:00",
+    "hosting": "Sites - aplicação estática",
+    "access_mode": "public"
+  }
 }

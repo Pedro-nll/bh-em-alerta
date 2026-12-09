@@ -4,7 +4,7 @@ Sistema acadêmico para consultar a concentração histórica estimada de sinist
 
 ## Uso
 
-Sistema publicado: https://bh-em-alerta.mossykangaroo32.chatgpt.site
+Sistema publicado: https://pedro-nll.github.io/bh-em-alerta/
 
 Repositório: https://github.com/Pedro-nll/bh-em-alerta
 
@@ -23,7 +23,7 @@ pip install -r requirements.txt
 python -m http.server 8080 --directory web
 ```
 
-Abra http://localhost:8080. Não abra `index.html` por `file://`: o navegador precisa carregar módulos e JSONs por HTTP/HTTPS. O código da aplicação não usa framework, cookies, geolocalização ou analytics. A hospedagem pode definir cookies técnicos (foi observado __cf_bm da Cloudflare) e manter registros de acesso.
+Abra http://localhost:8080. Não abra `index.html` por `file://`: o navegador precisa carregar módulos e JSONs por HTTP/HTTPS. O código da aplicação não usa framework, cookies, geolocalização ou analytics. A hospedagem pode manter registros técnicos de acesso. Na verificação do GitHub Pages, as cinco respostas não enviaram Set-Cookie; isso não certifica ausência em todas as situações.
 
 ## Fonte e obtenção dos dados
 
@@ -76,7 +76,7 @@ A explicação local troca uma dimensão por vez por uma referência fixa: Centr
 
 O comando de treino sobrescreve os artefatos locais. Execute atualizações em uma cópia/branch, confira o período e os hashes, compare versões no MESMO conjunto de avaliação e peça revisão de outro integrante antes de publicar. Ainda não há gate automatizado de degradação de 5%, configuração de versão ativa ou rollback por arquivo único. É possível restaurar uma versão pelo histórico Git; isso não satisfaz integralmente o RNF19 original.
 
-A hospedagem inicial usa Sites com arquivos estáticos. É uma adaptação ao planejamento, que previa GitHub Pages. Não há backend ou API de inferência. `web/` está pronta para GitHub Pages: crie um repositório, envie o código e habilite **Settings > Pages > GitHub Actions**, depois execute o workflow manual `pages.yml`. O workflow `ci.yml` foi executado e aprovado no GitHub Actions: [execução 2](https://github.com/Pedro-nll/bh-em-alerta/actions/runs/48181226460). Foram 31 testes Python aprovados, um teste da base bruta ignorado porque o CSV não integra o Git, e nove grupos JavaScript aprovados. Ruff e ESLint também passaram.
+A entrega usa GitHub Pages com arquivos estáticos de `web/`, sem backend ou API de inferência. A origem em **Settings > Pages** está configurada como **GitHub Actions**. Para republicar, execute o workflow manual `pages.yml` sobre `main`. A [publicação inicial no Pages](https://github.com/Pedro-nll/bh-em-alerta/actions/runs/48213013040) foi aprovada. O workflow `ci.yml` foi executado e aprovado no GitHub Actions: [execução 3](https://github.com/Pedro-nll/bh-em-alerta/actions/runs/48212794894). Foram 31 testes Python aprovados, um teste da base bruta ignorado porque o CSV não integra o Git, e nove grupos JavaScript aprovados. Ruff e ESLint também passaram.
 
 Não há credenciais, segredos ou tokens no código. Os arquivos `.openai/hosting.json` e `dist/`, quando presentes, pertencem à publicação pelo Sites; não são necessários para o GitHub Pages.
 
@@ -90,6 +90,8 @@ Os relatórios públicos pytest.log e pytest.xml têm caminhos locais e identifi
 
 ## Verificação ampliada e entrega
 
-Foram verificadas seis larguras de tela, nove regionais, navegação por teclado, recuperação após falha de carregamento e continuidade de consultas após indisponibilidade do servidor. Em ensaio adicional, 50 consultas pelos quatro filtros passaram: título da regional, nove itens no ranking, 42 células rotuladas e ausência de NaN/undefined; sem erros de console observados. Esse ensaio foi funcional e não mediu latência. Três auditorias móveis PageSpeed/Lighthouse obtiveram 100 em Performance, 100 em Acessibilidade, 100 em Boas Práticas e 92 em SEO. São ensaios de laboratório; não substituem testes com aparelhos e pessoas. Evidências: `reports/verificacao_ampliada.json`, `reports/verificacao_http.json` e `reports/lighthouse.json`.
+Foram verificadas seis larguras de tela, nove regionais, navegação por teclado, recuperação após falha de carregamento e continuidade de consultas após indisponibilidade do servidor. Em ensaio adicional, 50 consultas pelos quatro filtros passaram: título da regional, nove itens no ranking, 42 células rotuladas e ausência de NaN/undefined; sem erros de console observados. Esse ensaio foi funcional e não mediu latência. Antes da migração, três auditorias móveis PageSpeed/Lighthouse na hospedagem anterior obtiveram 100 em Performance, 100 em Acessibilidade, 100 em Boas Práticas e 92 em SEO. São ensaios de laboratório; não substituem testes com aparelhos e pessoas. Evidências: `reports/verificacao_ampliada.json`, `reports/verificacao_http.json` e `reports/lighthouse.json`.
 
 O relatório final e o guia interno estão em `docs/`. A entrega solicitada é o relatório PDF e a URL pública do sistema, acompanhada de instruções de uso. O guia e o roteiro editável orientam as verificações humanas ainda pendentes.
+
+A migração foi verificada em `reports/migracao_github_pages.json`: HTTPS, quatro JSONs, modelo idêntico ao local, 50 consultas funcionais e restauração de filtros pela URL. Não houve nova medição de Lighthouse ou latência no Pages.

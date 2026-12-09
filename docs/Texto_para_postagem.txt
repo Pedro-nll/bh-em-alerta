@@ -1,0 +1,9 @@
+BH em Alerta — Tópicos em Computação I
+
+Segue em anexo o relatório final do BH em Alerta, com a descrição e os requisitos do sistema, a construção e avaliação do modelo de IA, os princípios éticos, a arquitetura, os testes realizados e as limitações da versão entregue.
+
+Acesso ao sistema: https://pedro-nll.github.io/bh-em-alerta/
+
+Como usar: aguarde o carregamento, selecione regional, mês, dia da semana e faixa de horário e clique em “Consultar estimativa”. Consulte o resultado, a explicação, o ranking das regionais e o quadro semanal. As seções “Sobre o modelo” e “Limitações” apresentam a fonte dos dados e os cuidados de interpretação. Não é necessário cadastro.
+
+O sistema apresenta estimativas históricas agregadas de sinistros com vítimas; não representa risco individual nem recomenda rotas.
